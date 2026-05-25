@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Paywall Bypass Tracker",
+  "version": "1.0",
+  "description": "Detects paywalled pages and surfaces archive alternatives.",
+  "permissions": ["tabs", "storage", "scripting", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Paywall Tracker"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

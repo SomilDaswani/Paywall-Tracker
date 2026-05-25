@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Paywall Tracker</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="header">
+    <span class="header-title">Paywall Tracker</span>
+    <button id="clear-btn" title="Clear log">Clear</button>
+  </div>
+
+  <div id="empty-state" class="empty-state hidden">
+    No paywalled pages detected yet.
+  </div>
+
+  <ul id="log-list"></ul>
+
+  <script src="popup.js"></script>
+</body>
+</html>
